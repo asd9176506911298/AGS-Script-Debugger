@@ -1,0 +1,9 @@
+{
+  "exe": "C:\\Games\\MyGame\\Game.exe",
+  "port": 8765,
+
+  "module": "Game.exe",
+  "room_offset": "0x0",
+  "globals_ptr": "0x0",
+  "globals_inst_off": "0xC"
+}

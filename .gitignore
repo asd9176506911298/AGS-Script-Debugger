@@ -1,0 +1,11 @@
+# Generated from the game's scripts: derived from copyrighted game data, do not commit.
+data/
+# Local settings (contains your install path)
+config.json
+# Extracted scripts / decompiler output
+*.s
+*.o
+scripts/
+# Python
+__pycache__/
+*.pyc
